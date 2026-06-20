@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment files (if any get created inside)
+.venv/
+venv/
+ENV/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
